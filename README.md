@@ -6,7 +6,7 @@
 
 Given an undirected graph $G = (V, E)$, where $V$ is a set of $n$ vertices and $E$ is a set of edges connecting them, the task is to divide the graph into two vertex sets $V_1$ and $V_2$ of equal size such that the number of edges between the two sets is minimized.
 
-![](https://i.ibb.co/sPVJWcF/graph-partitioning.png)
+![image](./images/graph_partitioning.PNG)
 
 ### 1.2 Purpose of Graph Partitioning
 
@@ -87,6 +87,8 @@ The cut size is the number of edges between partitions; a smaller cut size indic
     * Two parent chromosomes are selected by tournament selection.
     * A random crossover point is chosen.
     * Offspring with unequal partition sizes are discarded.
+
+![image](./images/single_crossover.png)
 
 ### 2.6 Mutation Operator
 
