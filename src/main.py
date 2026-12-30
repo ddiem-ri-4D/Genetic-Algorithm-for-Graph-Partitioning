@@ -5,7 +5,7 @@ import time
 import sys
 import copy
 from utils import genPopulation, initGraph
-from operation import multiCrossover, mutation, tournament, multiCrossover # , singleCrossover
+from operation import multiCrossover, singleCrossover, mutation, tournament
 from evaluation import getCutsize, fitness
 
 # Parameters; global variables
